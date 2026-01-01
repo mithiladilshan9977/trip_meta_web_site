@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Meta - Your Dream Hotel Booking Experience</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-plane-departure"></i>
+                </div>
+                <h1 class="logo-text">Trip Meta</h1>
+            </div>
+            <h2 class="hero-title">Discover Your Perfect Stay</h2>
+            <p class="hero-subtitle">Book unique hotels and experiences around the world</p>
+            
+            <!-- Search Box -->
+            <div class="search-box">
+                <div class="search-field">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <input type="text" placeholder="Where are you going?">
+                </div>
+                <div class="search-field">
+                    <i class="fas fa-calendar-alt"></i>
+                    <input type="date" placeholder="Check-in">
+                </div>
+                <div class="search-field">
+                    <i class="fas fa-calendar-alt"></i>
+                    <input type="date" placeholder="Check-out">
+                </div>
+                <div class="search-field">
+                    <i class="fas fa-users"></i>
+                    <select>
+                        <option>1 Guest</option>
+                        <option>2 Guests</option>
+                        <option>3 Guests</option>
+                        <option>4+ Guests</option>
+                    </select>
+                </div>
+                <button class="search-btn">
+                    <i class="fas fa-search"></i>
+                    Search Hotels
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Trip Meta?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI Assistant</h3>
+                    <p>Our intelligent AI helps you find the perfect hotel based on your preferences and budget</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Guide Booking</h3>
+                    <p>Book professional local guides to make your travel experience unforgettable</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>High Secure Access</h3>
+                    <p>Bank-level encryption ensures your personal and payment information is always protected</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-search-location"></i>
+                    </div>
+                    <h3>Search Your Dream Hotels</h3>
+                    <p>Advanced filters help you discover hotels that match your exact requirements</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3>Easy Payment</h3>
+                    <p>Multiple payment options with instant confirmation and flexible cancellation</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Our dedicated support team is always ready to assist you at any time</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Destinations Slider -->
+    <section class="destinations">
+        <div class="container">
+            <h2 class="section-title">Popular Destinations</h2>
+            <div class="slider-container">
+                <button class="slider-btn prev" onclick="moveSlide(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="slider">
+                    <div class="slide active">
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800" alt="Paris">
+                        <div class="slide-content">
+                            <h3>Paris, France</h3>
+                            <p>From $120/night</p>
+                        </div>
+                    </div>
+                    
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?w=800" alt="Bali">
+                        <div class="slide-content">
+                            <h3>Bali, Indonesia</h3>
+                            <p>From $85/night</p>
+                        </div>
+                    </div>
+                    
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=800" alt="Maldives">
+                        <div class="slide-content">
+                            <h3>Maldives</h3>
+                            <p>From $250/night</p>
+                        </div>
+                    </div>
+                    
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=800" alt="London">
+                        <div class="slide-content">
+                            <h3>London, UK</h3>
+                            <p>From $150/night</p>
+                        </div>
+                    </div>
+                    
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1524850011238-e3d235c7d4c9?w=800" alt="Dubai">
+                        <div class="slide-content">
+                            <h3>Dubai, UAE</h3>
+                            <p>From $180/night</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="slider-btn next" onclick="moveSlide(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <div class="slider-dots">
+                <span class="dot active" onclick="currentSlide(0)"></span>
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+                <span class="dot" onclick="currentSlide(4)"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Hotels -->
+    <section class="featured-hotels">
+        <div class="container">
+            <h2 class="section-title">Featured Hotels</h2>
+            <div class="hotels-grid">
+                <div class="hotel-card">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600" alt="Luxury Hotel">
+                    <div class="hotel-info">
+                        <div class="hotel-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3>Grand Luxury Resort</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Paris, France</p>
+                        <div class="price-row">
+                            <span class="price">$299<span>/night</span></span>
+                            <button class="book-btn">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hotel-card">
+                    <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=600" alt="Beach Resort">
+                    <div class="hotel-info">
+                        <div class="hotel-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <h3>Ocean View Paradise</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Maldives</p>
+                        <div class="price-row">
+                            <span class="price">$399<span>/night</span></span>
+                            <button class="book-btn">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hotel-card">
+                    <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=600" alt="Mountain Lodge">
+                    <div class="hotel-info">
+                        <div class="hotel-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <h3>Alpine Mountain Lodge</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Swiss Alps</p>
+                        <div class="price-row">
+                            <span class="price">$249<span>/night</span></span>
+                            <button class="book-btn">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hotel-card">
+                    <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600" alt="City Hotel">
+                    <div class="hotel-info">
+                        <div class="hotel-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <h3>Metropolitan Suites</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> New York, USA</p>
+                        <div class="price-row">
+                            <span class="price">$199<span>/night</span></span>
+                            <button class="book-btn">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-overlay"></div>
+        <div class="container">
+            <h2>Ready to Start Your Journey?</h2>
+            <p>Join millions of travelers who trust Trip Meta for their perfect stay</p>
+            <button class="cta-btn">Explore Hotels Now</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-plane-departure"></i>
+                        </div>
+                        <h3>Trip Meta</h3>
+                    </div>
+                    <p>Your trusted partner for unforgettable travel experiences worldwide.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Featured Hotels</a></li>
+                        <li><a href="#">Destinations</a></li>
+                        <li><a href="#">Special Offers</a></li>
+                        <li><a href="#">Travel Guides</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Cancellation Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@tripmeta.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Travel Street, Tourism City</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Trip Meta. All rights reserved.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-amex"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
